@@ -1,9 +1,3 @@
-# AI-Powered Investor Intelligence Platform (InvestorLens)
-
-## About
-
-**InvestorLens** is an enterprise-grade financial RAG (Retrieval-Augmented Generation) and KPI intelligence platform built with **FastAPI**, **Azure OpenAI (GPT-4o & text-embedding-ada-002)**, **Azure AI Search**, and **Azure PostgreSQL**. It ingests corporate annual reports (PDFs), extracts structured financial KPIs and qualitative insights (risk factors, growth drivers), enables hybrid vector + keyword semantic search with an AI Analyst chat interface, and deploys to **Azure Kubernetes Service (AKS)** via **Docker** and **GitHub Actions**.
-
 <img width="1906" height="945" alt="RAGproject" src="https://github.com/user-attachments/assets/5024af81-e07e-47ed-a4ab-a40c439522f2" />
 
 ## Frontend Dashboard
